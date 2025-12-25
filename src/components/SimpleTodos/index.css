@@ -1,0 +1,48 @@
+/* Write your CSS here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.background-container {
+  background-color: #ffc2a0;
+  font-family: Roboto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 5px;
+  height: 100vh;
+}
+
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 8px;
+  width: 95%;
+  padding: 20px;
+}
+
+.heading {
+  color: #ff8542;
+}
+
+.todo-lists {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media screen and (max-width: 576px) {
+  .background-container {
+    height: 100vh;
+  }
+  .heading {
+    font-size: 24px;
+  }
+}

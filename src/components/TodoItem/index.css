@@ -1,0 +1,32 @@
+/* Write your CSS here */
+.single-task-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Roboto;
+}
+
+.task-title {
+  color: #000000;
+  margin-right: 15px;
+}
+
+.button {
+  border: 0.5px solid #ff0b37;
+  border-radius: 8px;
+  background: transparent;
+  color: #ff0b37;
+  width: 70px;
+  height: 30px;
+  cursor: pointer;
+}
+
+@media screen and (max-width:576px){
+  .task-title{
+    font-size: 12px;
+  }
+
+  .button{
+    width: 50px;
+  }
+}
